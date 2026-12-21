@@ -8,7 +8,7 @@ description: |
   publicitario, muletillas como «cabe destacar», negritas o paja.
 license: MIT
 metadata:
-  version: "5.0.2-es"
+  version: "5.0.2-es.2"
 ---
 
 # Humanizer
@@ -90,7 +90,7 @@ Identifica qué falla antes de cambiar un pasaje. A veces basta otro verbo u otr
 
 ### Qué devolver
 
-Sigue el formato que pida el usuario. Si no hace falta cambiar nada, devuelve el original intacto.
+Sigue el formato que pida el usuario. Si no hace falta cambiar nada, devuelve el original intacto y nada más: ni «No he cambiado nada», ni motivos, ni avisos. Explica algo solo si te piden ver los cambios o revisar.
 
 | Petición | Respuesta |
 |---|---|
@@ -127,6 +127,8 @@ Quita la mitad negativa cuando inventa una postura que nadie defendía. «No X, 
 Corta el veredicto que repite el párrafo. Son finales habituales «Y eso lo cambia todo», «Ahí está la clave», «Esto importa porque...», «Así de simple» y el resumen que empieza por «En definitiva», «En resumen» o «En conclusión».
 
 Busca también un mismo hecho estirado en frases diminutas con golpe final. Si los fragmentos solo cuentan repeticiones, une la cantidad a la acción. Respeta el ritmo propio del autor cuando el contexto o la muestra lo justifiquen.
+
+El remate puede ocupar todo el párrafo final: una reflexión esperanzadora («un símbolo de esperanza», «nos recuerda que») o una invitación genérica al lector («no es mala idea», «quizá sea el momento de»). Córtalo entero, sin retocarlo, y acaba en el último dato útil. Conserva el cierre que cuente algo propio del autor o pida algo concreto.
 
 Tras un ejemplo, una escena o una cifra, mira si la frase siguiente solo enuncia la lección. Si quitas una moraleja genérica, no escribas otra en su lugar. Conserva una consecuencia que el lector no podría deducir, una interrupción deliberada o un cambio de idea.
 

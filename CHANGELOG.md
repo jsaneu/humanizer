@@ -1,5 +1,10 @@
 # Changelog
 
+## 5.0.2-es.2
+
+- El patrón 2 cubre también el párrafo final entero de reflexión esperanzadora o invitación genérica al lector. Antes solo se retocaba.
+- Si un texto no necesita cambios, Humanizer lo devuelve sin comentarios.
+
 ## 5.0.2-es
 
 - Humanizer trabaja ahora con textos en español de España. Las instrucciones, los patrones, los ejemplos, el README y las comprobaciones están adaptados al español. La versión para inglés sigue en [blader/humanizer](https://github.com/blader/humanizer).
