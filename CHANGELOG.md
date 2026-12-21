@@ -1,5 +1,10 @@
 # Changelog
 
+## 5.0.2-es.4
+
+- En textos informales, Humanizer corrige solo las faltas claras, incluidas las tildes. No cambia expresiones correctas.
+- No atribuye al autor vivencias, sentimientos ni costumbres que no haya contado.
+
 ## 5.0.2-es.3
 
 - La comparación final revisa la fuerza de cada afirmación y conserva las salvedades, como «orientativo» o «pendiente de confirmar». En varios textos, «ayudarían a» se había convertido en «permitirían».

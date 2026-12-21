@@ -49,7 +49,7 @@ Humanizer revisa [26 patrones de escritura](#los-26-patrones). Parten de [Signs 
 - Mantiene el tú o el usted del borrador.
 - Corrige calcos del inglés como «hacer sentido» o «aplicar a un puesto», las Mayúsculas En Cada Palabra y las rayas a la inglesa.
 - Respeta otras variedades. Si el autor escribe en español de México o de Argentina, no lo cambia salvo que se lo pidas.
-- Respeta los chats: no corrige un «q», un «tb» ni una tilde que falta.
+- Respeta los mensajes informales: corrige las faltas claras, pero no toca un «q», un «tb», un taco ni tu forma de decir las cosas.
 
 ## Con tu voz
 

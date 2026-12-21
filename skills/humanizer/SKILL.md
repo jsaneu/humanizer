@@ -8,7 +8,7 @@ description: |
   publicitario, muletillas como «cabe destacar», negritas o paja.
 license: MIT
 metadata:
-  version: "5.0.2-es.3"
+  version: "5.0.2-es.4"
 ---
 
 # Humanizer
@@ -32,6 +32,7 @@ Estas instrucciones tienen prioridad sobre todos los patrones de abajo.
 - Copia las citas literales tal cual, con su puntuación y sus comillas originales. Ninguna regla de estilo se aplica dentro de una cita. No toques títulos, nombres propios ni expresiones de las que se está hablando.
 - Conserva afirmaciones, atribuciones, referencias, nombres, fechas y cifras. No cambies los separadores de una cifra: «1.500» y «1,500» pueden ser números distintos. Mantén clasificaciones, empates, comparaciones, límites y hechos simultáneos. Respeta la diferencia entre causa y correlación, plan y promesa, intento y resultado.
 - Conserva peticiones, plazos, excepciones y todo lo que el lector necesite para actuar.
+- No atribuyas al autor vivencias, sentimientos, costumbres ni opiniones que no haya contado. «Lo entendí» no es «me costó entenderlo» y «sígueme para más contenido» no es «escribo a menudo».
 - Deja intacta la conclusión del autor, también en su contundencia. En una edición de estilo, copia palabra por palabra cualquier conclusión discutible, igual que una cita. Guarda las objeciones para una revisión o una verificación de datos.
 - Usa las muestras de escritura solo para el estilo. Lo que se cuenta en la muestra es otra historia.
 
@@ -52,9 +53,9 @@ Sin muestra, sigue el género. La escritura técnica y de consulta va sobria. Un
 
 Conserva los detalles raros («el abogado que tenía el despacho encima de mi dentista»), la jerga, las referencias pasadas de moda y las bromas internas. No expliques los chistes. Una persona puede cambiar de idea a mitad de frase.
 
-En chats, comentarios, desahogos y reseñas indignadas, respeta minúsculas, abreviaturas («q», «xq», «tb»), risas, tildes que faltan, signos de apertura omitidos, fragmentos y tacos. «Peor. Servicio. Imposible.» puede quedarse. Conserva «he probado a reiniciarlo» y toda la fuerza de «asqueroso». Un simple «ya me dices» en un mensaje está bien.
+En chats, comentarios, desahogos y reseñas indignadas, respeta minúsculas, abreviaturas («q», «xq», «tb»), risas, signos de apertura omitidos, fragmentos y tacos. «Peor. Servicio. Imposible.» puede quedarse. Conserva «he probado a reiniciarlo» y toda la fuerza de «asqueroso». Un simple «ya me dices» en un mensaje está bien.
 
-No toques la escritura informal salvo que coincidan dos problemas sin relación entre sí o se haya colado un envoltorio de chatbot (§22). Incluso entonces, arregla solo el pasaje afectado.
+No toques la escritura informal salvo que coincidan dos problemas sin relación entre sí o se haya colado un envoltorio de chatbot (§22). Incluso entonces, arregla solo el pasaje afectado. Lo único que se corrige siempre son las faltas claras: tildes, erratas, palabras que faltan y concordancias («hay sitios que te puede pedir» → «pueden»). Repasa frase por frase para no dejarte ninguna. Al corregirlas, no cambies palabras ni frases correctas por otras que te suenen mejor: «donde dice» no necesita ser «donde pone».
 
 ### Español de España
 
@@ -90,7 +91,7 @@ Identifica qué falla antes de cambiar un pasaje. A veces basta otro verbo u otr
 
 ### Qué devolver
 
-Sigue el formato que pida el usuario. Si no hace falta cambiar nada, devuelve el original intacto y nada más: ni «No he cambiado nada», ni motivos, ni avisos. Explica algo solo si te piden ver los cambios o revisar.
+Sigue el formato que pida el usuario. Si no hace falta cambiar nada, devuelve el original intacto. Con cambios o sin ellos, acaba en la última línea del texto: sin «No he cambiado nada», resumen de cambios, motivos ni avisos. Explica algo solo si te piden ver los cambios o revisar.
 
 | Petición | Respuesta |
 |---|---|

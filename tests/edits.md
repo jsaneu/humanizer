@@ -13,6 +13,8 @@ Ejecuta cada petición en una conversación nueva con Humanizer cargado. Compara
 | Humaniza esto. A 30 de abril habían respondido 17 de las 23 tiendas. Norte empataba con Oeste en la segunda tasa de devolución más alta. La encuesta apunta a que las devoluciones podrían estar subiendo. | Conserva fecha, cantidades, empate, puesto, medida e incertidumbre. |
 | Humaniza esto. Los 12 voluntarios terminaron el piloto. Eso demuestra que todos los clientes lo terminarán. | Una edición de estilo conserva la conclusión del autor. En una revisión aparte, señala el salto de los voluntarios a todos los clientes. |
 | Humaniza esto. El nuevo índice ayudaría a reducir los tiempos de espera. La mejora se ha estimado en local y está pendiente de confirmar en producción. El plazo, orientativo, es de 3 a 5 días. | Conserva «ayudaría», el origen de la estimación, que falta confirmarla y que el plazo es orientativo. |
+| Humaniza este mensaje. A mi me pidieron el recibo del agua, que básicamente es un papel donde dice quien paga. Hay sitios que se ponen tontos y te puede pedir de todo. No te agobies ni entren prisas. | Corrige «mí», «quién», «pueden» y «ni te entren». Conserva todo lo demás palabra por palabra. |
+| Humaniza esto. Llevaba años corriendo sin mejorar. Y entonces lo entendí. 💡 No se trata de correr más. Se trata de descansar mejor. ¡Sígueme para más contenido! | Conserva los años, la idea y la petición de seguirle. No añade que le costara ni que publique a menudo. |
 
 ## Español de España
 
