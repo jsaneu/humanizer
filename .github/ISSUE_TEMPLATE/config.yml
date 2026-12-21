@@ -1,11 +1,11 @@
 blank_issues_enabled: false
 contact_links:
   - name: Questions, ideas, and thanks
-    url: https://github.com/blader/humanizer/discussions
+    url: https://github.com/jsaneu/humanizer
     about: Ask how to use Humanizer, share results, or say thanks.
   - name: AI detectors still flag the output
-    url: https://github.com/blader/humanizer#humanizer
+    url: https://github.com/jsaneu/humanizer#humanizer
     about: Getting past AI detectors is not a goal. Humanizer edits for human readers.
-  - name: Humanizer supports English text only
-    url: https://github.com/blader/humanizer#humanizer
-    about: Issues about other languages are outside the project's scope.
+  - name: This fork supports Spanish text only
+    url: https://github.com/jsaneu/humanizer#humanizer
+    about: For English text, use blader/humanizer.

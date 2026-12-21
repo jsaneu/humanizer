@@ -1,259 +1,269 @@
-# Humanizer
+# Humanizer (español de España)
 
-An agent skill that rewrites AI-sounding English prose so it reads like you wrote it.
+Una skill para agentes que reescribe textos en español con tono de IA para que parezcan escritos por ti.
 
-[![Sponsored by cfo.ai. Meet Ari, your AI finance team. Try it free.](assets/cfo-ai.svg)](https://cfo.ai/?utm_source=github&utm_medium=sponsorship&utm_campaign=humanizer)
+Es una adaptación de [blader/humanizer](https://github.com/blader/humanizer), que solo trabaja con textos en inglés. Los patrones, las muletillas y los ejemplos están pensados para el español de España.
 
-[![GitHub stars](https://img.shields.io/github/stars/blader/humanizer?style=flat)](https://github.com/blader/humanizer/stargazers) [![skills.sh installs](https://skills.sh/b/blader/humanizer)](https://skills.sh/blader/humanizer)
-
-![Before: We're excited to announce Undo Send. It's not just a 10-second delay — it's a smarter way to catch typos or missing attachments. Send with confidence. After: We added Undo Send. You have 10 seconds after hitting send to pull an email back if you spot a typo or forget an attachment.](assets/undo-send.svg)
+![Antes: Nos complace anunciar Deshacer envío. No es solo un margen de 10 segundos — es una forma más inteligente de detectar erratas u olvidos. Envía con confianza. Después: Hemos añadido Deshacer envío. Tienes 10 segundos para recuperar un correo si ves una errata o has olvidado el adjunto.](assets/undo-send.svg)
 
 ```bash
-npx skills add blader/humanizer
+npx skills add jsaneu/humanizer
 ```
 
-[Claude Code](#claude-code) · [Codex](#codex) · [Cursor](#cursor) · [Claude Desktop](#claudeai-and-claude-desktop) · [More ways to install](#installation)
+[Claude Code](#claude-code) · [Codex](#codex) · [Cursor](#cursor) · [Claude Desktop](#claudeai-y-claude-desktop) · [Más formas de instalarlo](#instalación)
 
-If you don't use a terminal, open [SKILL.md](SKILL.md), copy the prompt into your chat, and paste your draft underneath.
+Si no usas la terminal, abre [SKILL.md](SKILL.md), copia las instrucciones en tu chat y pega debajo tu borrador.
 
-## Try it
+## Pruébalo
 
-Paste a draft into your agent after installing the skill:
+Con la skill instalada, pega un borrador en tu agente:
 
 ```text
-Humanize this:
+Humaniza esto:
 
-We're excited to announce Undo Send. It's not just a 10-second delay — it's
-a smarter way to catch typos or missing attachments. Send with confidence.
+Nos complace anunciar Deshacer envío. No es solo un margen de 10 segundos — es
+una forma más inteligente de detectar erratas u olvidos. Envía con confianza.
 ```
 
-## What changes
+## Qué cambia
 
-Humanizer cuts filler and matches the tone to the person reading.
+Humanizer quita la paja y ajusta el tono a quien va a leer.
 
-| Draft | Rewrite |
+| Borrador | Reescritura |
 |---|---|
-| An erroneous duplicate charge was refunded today. Processing may take three business days. | Sorry we charged you twice. We refunded the extra charge today, though it may take three business days to show up. |
-| I truly appreciate your invaluable assistance in covering my Saturday on-call shift. Your flexibility made a huge difference. | Thanks for covering my Saturday on-call shift. That helped a lot. |
-| Offline access is a game changer, empowering you to stay productive wherever life takes you. Your changes sync automatically on reconnection. | You can now edit documents offline, and your changes sync when you reconnect. |
-| Absolute cell references remain invariant when formulas are copied. | When you copy a formula, an absolute reference like `$A$1` still points to cell A1. |
-| Great question! I'd be happy to help. The Q3 metrics are finalized and ready for review. Let me know if you'd like me to dive deeper! | The Q3 metrics are finalized and ready for review. |
+| Un cargo duplicado erróneo ha sido reembolsado hoy. El procesamiento puede demorar tres días hábiles. | Perdona, te hemos cobrado dos veces. Hoy te hemos devuelto el cobro de más, aunque puede tardar tres días laborables en aparecer. |
+| Agradezco enormemente tu invaluable ayuda al cubrir mi guardia del sábado. Tu flexibilidad marcó una gran diferencia. | Gracias por cubrirme la guardia del sábado. Me vino genial. |
+| El acceso sin conexión supone un antes y un después, permitiéndote mantener tu productividad estés donde estés. Tus cambios se sincronizan automáticamente al reconectar. | Ya puedes editar documentos sin conexión. Los cambios se sincronizan cuando vuelves a conectarte. |
+| Las referencias absolutas permanecen invariables al copiar fórmulas. | Al copiar una fórmula, una referencia absoluta como `$A$1` sigue apuntando a la celda A1. |
+| ¡Excelente pregunta! Estaré encantado de ayudarte. Las métricas del tercer trimestre están cerradas y listas para revisar. ¡No dudes en decirme si quieres que profundice! | Las métricas del tercer trimestre están cerradas y listas para revisar. |
 
-When a draft already works, Humanizer leaves it alone:
+Si un borrador ya funciona, lo deja como está:
 
-> I liked the prototype, though the onboarding still feels a little clunky.
+> El prototipo me ha gustado, aunque el registro todavía se hace un poco pesado.
 
-Humanizer checks [26 writing patterns](#the-26-patterns) drawn from Wikipedia's [Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing) and edits to real drafts.
+Humanizer revisa [26 patrones de escritura](#los-26-patrones). Parten de [Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing), de Wikipedia, y están adaptados a los tics de la IA en español.
 
-## Match your voice
+## Español de España
 
-Say you need to text wedding guests that heavy rain is moving the ceremony indoors, and your draft reads like a notice from the venue:
+- Usa «vosotros», «móvil» u «ordenador» en lugar del español neutro que suelen dar los modelos.
+- Mantiene el tú o el usted del borrador.
+- Corrige calcos del inglés como «hacer sentido» o «aplicar a un puesto», las Mayúsculas En Cada Palabra y las rayas a la inglesa.
+- Respeta otras variedades. Si el autor escribe en español de México o de Argentina, no lo cambia salvo que se lo pidas.
+- Respeta los chats: no corrige un «q», un «tb» ni una tilde que falta.
 
-> We regret to inform you that the outdoor wedding ceremony will take place indoors due to heavy rain. The original start time of 4 pm remains unchanged.
+## Con tu voz
 
-With a writing sample, Humanizer adapts the same message to match how you write:
+Tienes que avisar por el móvil a los invitados de una boda de que la ceremonia pasa al interior por la lluvia, y tu borrador parece un aviso del local:
 
-| Writing sample | Text to the guests |
+> Lamentamos informarles de que la ceremonia al aire libre se celebrará en el interior debido a las fuertes lluvias. La hora de inicio prevista, las 16:00, se mantiene sin cambios.
+
+Con una muestra de cómo escribes, Humanizer adapta ese mismo mensaje:
+
+| Muestra | Mensaje a los invitados |
 |---|---|
-| We're meeting at 3 instead of 2. Same conference room, bring your laptop. | Heavy rain today, so we're moving the ceremony indoors. Still starts at 4 pm. |
-| running about 10 min behind, grab a table without me if you get there first | heavy rain forced us indoors for the ceremony, still starting at 4 pm |
-| So glad you made it in safely! Text me when you're settled and we'll grab dinner. | With all this rain, we're moving the ceremony indoors. Still starting at 4 pm, and we're so glad you're here! |
+| Quedamos a las 3 en vez de a las 2. Misma sala, traeos el portátil. | Hoy llueve mucho, así que pasamos la ceremonia dentro. Sigue siendo a las 4. |
+| llego unos 10 min tarde, id cogiendo mesa si llegáis antes | llueve un montón, hacemos la ceremonia dentro, sigue siendo a las 4 |
+| ¡Qué bien que hayáis llegado! Avisadme cuando os instaléis y cenamos juntos. | Con la que está cayendo, pasamos la ceremonia dentro. Sigue siendo a las 4, ¡y qué bien que estéis aquí! |
 
-Paste two or three paragraphs of your own writing in the same genre as the draft:
+Pega dos o tres párrafos tuyos del mismo género que el borrador:
 
 ```text
-Humanize this in my voice.
+Humaniza esto con mi voz.
 
-Writing sample:
-[paste something you wrote]
+Muestra de escritura:
+[pega algo que hayas escrito]
 
-Draft:
-[paste the text to edit]
+Borrador:
+[pega el texto que quieres editar]
 ```
 
-Humanizer uses the sample for style only and takes the facts from your draft.
+Humanizer toma de la muestra solo el estilo. Los datos salen de tu borrador.
 
-## Usage
+## Uso
 
-| What you want | What to ask |
+| Qué quieres | Qué pedir |
 |---|---|
-| Just the rewrite | `Humanize this:` followed by the text |
-| The rewrite and a short explanation | `Humanize this and show the edits.` |
-| Feedback only | `Review this for AI writing patterns. Don't rewrite it.` |
-| A file edit | `Humanize the prose in docs/launch-post.md.` |
+| Solo la reescritura | `Humaniza esto:` seguido del texto |
+| La reescritura y una explicación breve | `Humaniza esto y enséñame los cambios.` |
+| Solo comentarios | `Revisa si este texto tiene patrones de IA. No lo reescribas.` |
+| Editar un archivo | `Humaniza la prosa de docs/anuncio.md.` |
+| Pasar un texto al español de España | `Humaniza esto y adáptalo al español de España.` |
 
-In clients that support skill shortcuts, you can also run `/humanizer`. On files, Humanizer reads the whole file first, leaves code, data, metadata, and link targets untouched, and reports what it covered.
+En los clientes que admiten atajos de skills también puedes usar `/humanizer`. Con archivos, Humanizer lee primero el archivo entero, no toca código, datos, metadatos ni destinos de enlaces, e informa de lo que ha revisado.
 
-Humanizer can add specific facts that weren't in your draft, so check new details before you publish. For a strict copyedit, ask it to use only the facts you supplied.
+Humanizer puede añadir datos concretos que no estaban en tu borrador, así que comprueba los detalles nuevos antes de publicar. Si quieres una corrección estricta, pídele que use solo los datos que le has dado.
 
-## Installation
+## Instalación
+
+El nombre de la skill es el mismo que el de la original. Si ya la tienes instalada, desinstálala antes para que no choquen.
 
 ### Claude Code
 
 ```text
-/plugin marketplace add blader/humanizer
+/plugin marketplace add jsaneu/humanizer
 /plugin install humanizer@humanizer
 ```
 
-The plugin requires Claude Code 2.1.142 or newer. On older versions, run `npx skills add blader/humanizer --global --agent claude-code`.
+El plugin requiere Claude Code 2.1.142 o posterior. En versiones anteriores, ejecuta `npx skills add jsaneu/humanizer --global --agent claude-code`.
 
 ### Codex
 
 ```bash
-npx skills add blader/humanizer --global --agent codex
+npx skills add jsaneu/humanizer --global --agent codex
 ```
 
-Or install it through the Codex plugin marketplace instead of the standalone skill:
+También puedes instalarlo desde el marketplace de plugins de Codex en lugar de la skill suelta:
 
 ```bash
-codex plugin marketplace add blader/humanizer
+codex plugin marketplace add jsaneu/humanizer
 codex plugin add humanizer@humanizer
 ```
 
 ### Cursor
 
 ```bash
-npx skills add blader/humanizer --global --agent cursor
+npx skills add jsaneu/humanizer --global --agent cursor
 ```
 
 ### GitHub CLI
 
 ```bash
-gh skill preview blader/humanizer humanizer
-gh skill install blader/humanizer humanizer
+gh skill preview jsaneu/humanizer humanizer
+gh skill install jsaneu/humanizer humanizer
 ```
 
-GitHub CLI uses the latest release by default. Add `--scope user` to install across projects.
+GitHub CLI usa por defecto la última versión publicada. Añade `--scope user` para instalarlo en todos tus proyectos.
 
 ### pi
 
 ```bash
-pi install git:github.com/blader/humanizer
+pi install git:github.com/jsaneu/humanizer
 ```
 
-Add `-l` for the current project. Run `pi update --extensions` for updates.
+Añade `-l` para instalarlo solo en el proyecto actual. Ejecuta `pi update --extensions` para actualizar.
 
-### Claude.ai and Claude Desktop
+### Claude.ai y Claude Desktop
 
-[Download the ZIP](https://github.com/blader/humanizer/archive/refs/heads/main.zip) or choose **Code → Download ZIP**. Upload it as a skill in Settings.
+[Descarga el ZIP](https://github.com/jsaneu/humanizer/archive/refs/heads/main.zip) o elige **Code → Download ZIP**. Súbelo como skill en los ajustes.
 
-### Other agents
+### Otros agentes
 
 ```bash
-npx skills add blader/humanizer --global --agent '*'
+npx skills add jsaneu/humanizer --global --agent '*'
 ```
 
-This installs Humanizer for every agent the Skills CLI supports, including Gemini CLI, GitHub Copilot, and Windsurf. Omit `--global` to install in the current project. You can also copy [SKILL.md](SKILL.md) into your agent's skill folder.
+Esto instala Humanizer en todos los agentes compatibles con Skills CLI, como Gemini CLI, GitHub Copilot y Windsurf. Omite `--global` para instalarlo en el proyecto actual. También puedes copiar [SKILL.md](SKILL.md) en la carpeta de skills de tu agente.
 
-## How it works
+## Cómo funciona
 
-The same export speedup reads differently depending on where it goes:
+La misma mejora se cuenta de otra forma según dónde se publique:
 
-**Release notes**
+**Notas de versión**
 
-> Exporting a 2 GB file now takes 11 minutes, down from 14.
+> Exportar un archivo de 2 GB tarda ahora 11 minutos en lugar de 14.
 
-**Blog post**
+**Entrada de blog**
 
-> Getting a 2 GB export down from 14 minutes to 11 sounds small on paper, until you're the one staring at the progress bar before a client call.
+> Bajar una exportación de 2 GB de 14 minutos a 11 parece poca cosa, hasta que eres tú quien mira la barra de progreso antes de una llamada con un cliente.
 
-Humanizer reads the full draft before changing anything, keeping specific details that sound like the writer and rewriting passages that feel generic or stiff. Before returning the edit, it checks the rewrite against the original so quotes, numbers, and conclusions stay intact.
+Humanizer lee el borrador entero antes de cambiar nada. Conserva los detalles que suenan al autor y reescribe los pasajes genéricos o rígidos. Antes de devolver el texto, lo compara con el original para que citas, cifras y conclusiones sigan intactas.
 
-## The 26 patterns
+## Los 26 patrones
 
-The patterns are ordered strongest first. One word or punctuation mark rarely proves much on its own, so the weaker patterns only trigger when other tells show up nearby. Full rules and exceptions are in [SKILL.md](SKILL.md).
+Van de más a menos claros. Una palabra o un signo sueltos rara vez prueban algo, así que los patrones débiles solo se aplican cuando hay otras señales cerca. Las reglas completas y sus excepciones están en [SKILL.md](SKILL.md).
 
-### A. Staging instead of stating
+### A. Escenificar en vez de decir
 
-| # | Pattern | Before | After |
+| # | Patrón | Antes | Después |
 |---|---|---|---|
-| 1 | **Not X but Y** | It's not just a faster build tool. It's a workflow upgrade that saves hours every week. | The new build tool runs faster and saves hours every week. |
-| 2 | **One-line closers and dramatic fragments** | We cut cold starts in half. No hacks. No workarounds. That's the real win. | We cut cold starts in half without adding workarounds. |
-| 3 | **Sayings that sound deep** | Trust is the currency of remote work. At its core, it's about keeping commitments across time zones. | Remote teams depend on people keeping commitments across time zones. |
-| 4 | **Staged run-up before the point** | Here's what you need to know. The migration has to finish before Friday. | The migration has to finish before Friday. |
-| 5 | **Arguing with no one** | I'm not saying we should skip testing, but we need to ship the fix today. | We need to ship the fix today. |
+| 1 | **No es X, es Y** | No es solo una herramienta de compilación más rápida. Es una mejora del flujo de trabajo que ahorra horas cada semana. | La nueva herramienta de compilación es más rápida y ahorra horas cada semana. |
+| 2 | **Remates de una línea y fragmentos dramáticos** | Hemos reducido a la mitad el arranque en frío. Sin trucos. Sin parches. Esa es la verdadera victoria. | Hemos reducido a la mitad el arranque en frío sin recurrir a parches. |
+| 3 | **Frases que suenan profundas** | La confianza es la moneda de cambio del teletrabajo. En esencia, se trata de cumplir los compromisos entre husos horarios. | Los equipos en remoto dependen de que cada uno cumpla lo que promete, aunque trabajen en husos horarios distintos. |
+| 4 | **Preámbulos antes de ir al grano** | Esto es lo que necesitas saber. La migración tiene que acabar antes del viernes. | La migración tiene que acabar antes del viernes. |
+| 5 | **Discutir con nadie** | No digo que debamos saltarnos las pruebas, pero hay que publicar el arreglo hoy. | Hay que publicar el arreglo hoy. |
 
-### B. Rhythm by rule
+### B. Ritmo de plantilla
 
-| # | Pattern | Before | After |
+| # | Patrón | Antes | Después |
 |---|---|---|---|
-| 6 | **Forced triads** | The workshop offers connection, collaboration, and peer feedback on drafts. | You read each other's drafts and give feedback. |
-| 7 | **Repeated sentence openings** | We checked the logs. We checked the config. We restarted the worker. | We checked the logs and config, then restarted the worker. |
-| 8 | **Dashes as the universal connector** | The rollout — delayed twice already — starts Monday — assuming QA signs off. | The rollout, already delayed twice, starts Monday if QA signs off. |
-| 9 | **Stacked qualifiers** | It could potentially cost more if we go over 50 seats. | Going over 50 seats could cost more. |
-| 10 | **Hyphenated pairs everywhere** | The process is well-documented. | The process is well documented. |
-| 11 | **Passive voice and missing subjects** | Your application was rejected by the board. A new application may be submitted in May. | The board turned down your application. You can apply again in May. |
+| 6 | **Tríos forzados** | El taller ofrece conexión, colaboración y comentarios sobre los borradores. | En el taller leéis los borradores de los demás y los comentáis. |
+| 7 | **Frases que empiezan igual** | Nosotros revisamos los registros. Nosotros revisamos la configuración. Nosotros reiniciamos el proceso. | Revisamos los registros y la configuración, y reiniciamos el proceso. |
+| 8 | **La raya como conector universal** | El despliegue — ya retrasado dos veces — empieza el lunes — siempre que Calidad dé el visto bueno. | El despliegue, que ya se ha retrasado dos veces, empieza el lunes si Calidad da el visto bueno. |
+| 9 | **Atenuantes acumulados** | Podría potencialmente llegar a costar más si superamos los 50 usuarios. | Si superamos los 50 usuarios, podría costar más. |
+| 10 | **Calcos del inglés** | Hace sentido aplicar a la beca en base a tus notas. | Con tus notas, tiene sentido pedir la beca. |
+| 11 | **Pasiva y sujetos ausentes** | Su solicitud fue rechazada por la comisión. Una nueva solicitud podrá ser presentada en mayo. | La comisión ha rechazado su solicitud. Puede presentar otra en mayo. |
 
-### C. Inflation and borrowed authority
+### C. Inflar y tomar prestada autoridad
 
-| # | Pattern | Before | After |
+| # | Patrón | Antes | Después |
 |---|---|---|---|
-| 12 | **Overused AI words** | Let's delve into the intricate pricing landscape. Plans start at $9 per seat. | Plans start at $9 per seat. |
-| 13 | **Inflated significance** | Opening our Chicago office marks a pivotal moment for our Midwest customers. | We opened an office in Chicago for our Midwest customers. |
-| 14 | **Vague connection or association** | He was associated with Acme Corp, which he co-founded in 2021. | He co-founded Acme Corp in 2021. |
-| 15 | **Shallow -ing phrases** | Revenue grew 18% in Q3, underscoring strong execution and reflecting growing demand. | Revenue grew 18% in Q3. |
-| 16 | **Sales language** | Nestled in the heart of downtown, our boutique hotel offers breathtaking skyline views and an unmatched guest experience. | The hotel is downtown and has skyline views. |
-| 17 | **Borrowed authority** | Industry experts say long forms hurt conversion. In our test, 7 of 10 users dropped off at step three. | In our test, 7 of 10 users dropped off at step three of the form. |
-| 18 | **Avoiding is, are, and has** | The CLI serves as the main interface and features built-in retries. | The CLI is the main interface and has built-in retries. |
+| 12 | **Palabras y muletillas de IA** | Cabe destacar que, en el panorama actual, contamos con un amplio abanico de planes desde 9 € por usuario. | Hay planes desde 9 € por usuario. |
+| 13 | **Importancia inflada** | La apertura de nuestra oficina en Sevilla marca un antes y un después para nuestros clientes andaluces. | Hemos abierto una oficina en Sevilla para nuestros clientes andaluces. |
+| 14 | **Relaciones vagas** | Estuvo vinculado a Acme, empresa que cofundó en 2021. | Cofundó Acme en 2021. |
+| 15 | **Gerundios de relleno** | Los ingresos crecieron un 18 % en el tercer trimestre, poniendo de manifiesto una sólida ejecución y reflejando una demanda creciente. | Los ingresos crecieron un 18 % en el tercer trimestre. |
+| 16 | **Lenguaje publicitario** | Ubicado en pleno corazón de la ciudad, nuestro hotel boutique ofrece impresionantes vistas y una experiencia inigualable. | El hotel está en el centro y tiene vistas a la ciudad. |
+| 17 | **Autoridad prestada** | Los expertos coinciden en que los formularios largos perjudican la conversión. En nuestra prueba, 7 de cada 10 usuarios abandonaron en el tercer paso. | En nuestra prueba, 7 de cada 10 usuarios abandonaron el formulario en el tercer paso. |
+| 18 | **Rodeos para no usar un verbo sencillo** | La CLI se erige como la interfaz principal y realiza una validación de los datos. | La CLI es la interfaz principal y valida los datos. |
 
-### D. Formatting by rule
+### D. Formato de plantilla
 
-| # | Pattern | Before | After |
+| # | Patrón | Antes | Después |
 |---|---|---|---|
-| 19 | **Bold as decoration** | Your **link** expires in **24 hours**, and the **host** can send a new one. | Your link expires in 24 hours, and the host can send a new one. |
-| 20 | **Decorative headings** | 🚀 Our Exciting Editor Launch Timeline | Editor launch schedule |
-| 21 | **Curly quotation marks** | Click “Save”, then "Close". | Click "Save", then "Close". |
+| 19 | **Negrita decorativa** | Tu **enlace** caduca en **24 horas** y el **anfitrión** puede enviarte otro. | Tu enlace caduca en 24 horas y el anfitrión puede enviarte otro. |
+| 20 | **Encabezados decorativos** | 🚀 Nuestro Emocionante Calendario De Lanzamiento Del Editor | Calendario de lanzamiento del editor |
+| 21 | **Comillas a la inglesa** | Pulsa “Guardar,” y luego "Cerrar." | Pulsa «Guardar» y luego «Cerrar». |
 
-### E. Leftovers from the chat and the draft
+### E. Restos del chat y del borrador
 
-| # | Pattern | Before | After |
+| # | Patrón | Antes | Después |
 |---|---|---|---|
-| 22 | **Chatbot residue** | Great question! The shop opens Friday. I hope this helps. | The shop opens Friday. |
-| 23 | **Knowledge-limit disclaimers and guesses** | Little is known about her early career, suggesting she prefers to keep a low profile. | Public sources don't cover her early career. |
-| 24 | **A heading repeated in the first sentence** | **Uptime** · Uptime matters. We guarantee 99.9% uptime per 30-day month. | **Uptime** · We guarantee 99.9% uptime per 30-day month (about 43 minutes of downtime). |
-| 25 | **Writing about the document instead of its subject** | The table below compares seasonal fares. July tickets cost twice as much as May tickets. | July tickets cost twice as much as May tickets. |
+| 22 | **Restos del chatbot** | ¡Excelente pregunta! La tienda abre el viernes. Espero que esto te sirva. | La tienda abre el viernes. |
+| 23 | **Avisos sobre lo que no se sabe y conjeturas** | Se sabe poco de sus inicios, lo que sugiere que prefiere mantener un perfil bajo. | Las fuentes públicas no hablan de sus inicios. |
+| 24 | **El encabezado repetido en la primera frase** | **Disponibilidad** · La disponibilidad es crucial. Garantizamos un 99,9 % por cada mes de 30 días. | **Disponibilidad** · Garantizamos un 99,9 % por cada mes de 30 días (unos 43 minutos de caída como máximo). |
+| 25 | **Escribir sobre el documento en vez del tema** | La siguiente tabla compara las tarifas por temporada. Los billetes de julio cuestan el doble que los de mayo. | Los billetes de julio cuestan el doble que los de mayo. |
 
-### F. Writing for the wrong reader
+### F. Escribir para otro lector
 
-| # | Pattern | Before | After |
+| # | Patrón | Antes | Después |
 |---|---|---|---|
-| 26 | **Re-explaining what the reader knows** | As you know, we need 99% of requests under 400 ms before launch. Across 41,228 requests, 99.4% finished under 400 ms, so we can ship today. | We can ship today: 99.4% of 41,228 requests finished under 400 ms. |
+| 26 | **Explicar lo que el lector ya sabe** | Como bien sabes, antes de publicar necesitamos que el 99 % de las peticiones baje de 400 ms. De 41.228 peticiones, el 99,4 % tardó menos de 400 ms, así que podemos publicar hoy. | Podemos publicar hoy: el 99,4 % de 41.228 peticiones tardó menos de 400 ms. |
 
-## Full example
+## Ejemplo completo
 
 <details>
-<summary>An email about a delayed order</summary>
+<summary>Un correo sobre un pedido retrasado</summary>
 
-**Before**
+**Antes**
 
-> We understand how important timely delivery is to you, and we sincerely apologize for any inconvenience this may have caused. Due to an unexpected delay at our warehouse, your order, originally scheduled to arrive on Friday, will now arrive on Monday.
+> Entendemos lo importante que es para usted recibir su pedido a tiempo y lamentamos sinceramente cualquier inconveniente que esto haya podido ocasionarle. Debido a un retraso inesperado en nuestro almacén, su pedido, cuya entrega estaba prevista inicialmente para el viernes, llegará el lunes.
 >
-> Your satisfaction is our top priority. If the updated delivery date no longer meets your needs, please don't hesitate to reach out to us by replying to this email by noon tomorrow to request a full refund.
+> Su satisfacción es nuestra máxima prioridad. Si la nueva fecha de entrega ya no se ajusta a sus necesidades, no dude en ponerse en contacto con nosotros respondiendo a este correo antes de las 12:00 de mañana para solicitar el reembolso íntegro.
 
-**After**
+**Después**
 
-> Sorry your order is running late. It got held up at our warehouse and will arrive Monday instead of Friday.
+> Sentimos el retraso de su pedido. Se ha quedado retenido en nuestro almacén y llegará el lunes en lugar del viernes.
 >
-> If Monday is too late, reply by noon tomorrow and we'll refund it in full.
+> Si el lunes le viene tarde, responda a este correo antes de las 12:00 de mañana y le devolveremos el importe íntegro.
 
 </details>
 
-## Evidence and limits
+## Límites
 
-In a [community blind comparison](https://github.com/blader/humanizer/issues/229), AI judges preferred an earlier Humanizer rewrite over the original in 16 of 16 pairs, though every judge came from one model family and AI detectors still flagged most of the rewrites.
+Humanizer edita prosa en español para lectores humanos. No está hecho para burlar detectores de IA.
 
-Humanizer edits English prose for human readers. It isn't built to bypass AI detectors.
+La [comparación a ciegas](https://github.com/blader/humanizer/issues/229) del proyecto original se hizo con otra versión de la skill. Esta adaptación todavía no tiene una evaluación propia. Puedes probarla con las [comprobaciones de edición](tests/edits.md).
 
-## Sources
+## Fuentes
 
-- [Wikipedia's Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing), maintained by [WikiProject AI Cleanup](https://en.wikipedia.org/wiki/Wikipedia:WikiProject_AI_Cleanup).
-- [El Attar et al.](https://arxiv.org/abs/2606.04177) studied which signals vary by model and subject.
-- [Rallapalli et al.](https://aclanthology.org/2026.findings-emnlp.1375/) compared style across eight genres and eleven models.
+- [blader/humanizer](https://github.com/blader/humanizer), el proyecto original.
+- [Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing), de Wikipedia, que mantiene el [WikiProject AI Cleanup](https://en.wikipedia.org/wiki/Wikipedia:WikiProject_AI_Cleanup).
+- [El Attar et al.](https://arxiv.org/abs/2606.04177) estudiaron qué señales varían según el modelo y el tema.
+- [Rallapalli et al.](https://aclanthology.org/2026.findings-emnlp.1375/) compararon el estilo en ocho géneros y once modelos.
 
-## Version history
+## Historial de versiones
 
-[Changelog](CHANGELOG.md)
+[Registro de cambios](CHANGELOG.md)
 
-## License
+## Licencia
 
 [MIT](LICENSE)

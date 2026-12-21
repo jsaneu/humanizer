@@ -1,12 +1,12 @@
 {
   "name": "humanizer",
-  "description": "Rewrite AI-sounding text so it reads like the writer without changing what it says.",
-  "version": "5.0.2",
+  "description": "Reescribe textos en español de España que suenan a IA para que parezcan escritos por su autor, sin cambiar lo que dicen.",
+  "version": "6.0.0",
   "author": {
     "name": "blader"
   },
-  "homepage": "https://github.com/blader/humanizer",
-  "repository": "https://github.com/blader/humanizer",
+  "homepage": "https://github.com/jsaneu/humanizer",
+  "repository": "https://github.com/jsaneu/humanizer",
   "license": "MIT",
-  "keywords": ["writing", "editing", "humanize", "prose", "style"]
+  "keywords": ["writing", "editing", "humanize", "prose", "style", "español", "spanish"]
 }

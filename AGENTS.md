@@ -4,7 +4,7 @@ This file explains how to change Humanizer without breaking its package or promp
 
 ## What this repo contains
 
-Humanizer is an agent skill written in Markdown. `SKILL.md` is the prompt that agents read. The repo has no build step.
+Humanizer is an agent skill written in Markdown. This fork edits prose in Spanish from Spain. `SKILL.md` is the prompt that agents read. The repo has no build step.
 
 Keep the skill portable. Do not write instructions that limit it to one or two agent tools.
 
@@ -20,6 +20,12 @@ Keep the skill portable. Do not write instructions that limit it to one or two a
 - `package.json` makes the repo a pi package. Its `pi.skills` entry points at the repo root so pi loads the root `SKILL.md`. Do not add a `version` field; pi installs from git.
 - `agents/openai.yaml` holds the display name, short description, and default prompt for OpenAI-compatible agents.
 - `scripts/validate-package.py` checks package files and shared values. [Editing checks](tests/edits.md) cover behavior.
+
+## Language
+
+- Write `SKILL.md`, `README.md`, `tests/edits.md`, new `CHANGELOG.md` notes, and plugin descriptions in Spanish from Spain.
+- Use watched phrases that appear in real Spanish drafts. Do not translate English ones word for word.
+- When you bring in changes from `blader/humanizer`, adapt the rule and write a new Spanish example. Pattern 10 differs: here it covers calques from English.
 
 ## Rules for changes
 

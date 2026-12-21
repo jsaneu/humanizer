@@ -145,8 +145,8 @@ renamed = [
 ]
 if renamed:
     raise SystemExit("Match the README pattern names to SKILL.md: " + "; ".join(renamed))
-if f"## The {pattern_count} patterns" not in README:
-    raise SystemExit(f"Title the README pattern section 'The {pattern_count} patterns'")
+if f"## Los {pattern_count} patrones" not in README:
+    raise SystemExit(f"Title the README pattern section 'Los {pattern_count} patrones'")
 
 # A renumber can leave a section reference pointing at the wrong pattern or at
 # nothing. CHANGELOG.md keeps the numbers each release used, so read SKILL.md only.

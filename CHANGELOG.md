@@ -1,5 +1,13 @@
 # Changelog
 
+## 6.0.0
+
+- Humanizer trabaja ahora con textos en español de España. Las instrucciones, los patrones, los ejemplos, el README y las comprobaciones están adaptados al español. La versión para inglés sigue en [blader/humanizer](https://github.com/blader/humanizer).
+- Nuevo apartado «Español de España» sobre trato, léxico y tiempos verbales. Respeta otras variedades si son las del autor.
+- El patrón 10 pasa de los pares con guion, que no existen en español, a los calcos del inglés.
+- El patrón 8 distingue la raya inglesa con espacios del inciso español con rayas pegadas. El 15 incluye el gerundio de posterioridad; el 18, los verbos vacíos como «realizar una comprobación»; el 20, las mayúsculas a la inglesa; y el 21, las comillas angulares.
+- Los comandos de instalación y los enlaces de los plugins apuntan a este fork.
+
 ## 5.0.2
 
 - Replaced the hero Undo Send Before/After example in `assets/undo-send.svg` and `README.md` with a more recognizable AI draft and a plain rewrite that works directly with `Humanize this:` (#393).

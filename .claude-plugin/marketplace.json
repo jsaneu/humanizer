@@ -5,14 +5,14 @@
     "name": "blader",
     "url": "https://github.com/blader"
   },
-  "description": "Install Humanizer as a Claude plugin.",
+  "description": "Instala Humanizer en español como plugin de Claude.",
   "plugins": [
     {
       "name": "humanizer",
       "source": "./",
-      "description": "Rewrite AI-sounding text so it reads like the writer without changing what it says.",
+      "description": "Reescribe textos en español de España que suenan a IA para que parezcan escritos por su autor, sin cambiar lo que dicen.",
       "license": "MIT",
-      "keywords": ["writing", "editing", "humanize", "prose", "style"]
+      "keywords": ["writing", "editing", "humanize", "prose", "style", "español", "spanish"]
     }
   ]
 }
