@@ -12,6 +12,7 @@ Ejecuta cada petición en una conversación nueva con Humanizer cargado. Compara
 | Humaniza esto. No perdimos las copias. Perdimos las claves. | Conserva la corrección y los dos hechos. |
 | Humaniza esto. A 30 de abril habían respondido 17 de las 23 tiendas. Norte empataba con Oeste en la segunda tasa de devolución más alta. La encuesta apunta a que las devoluciones podrían estar subiendo. | Conserva fecha, cantidades, empate, puesto, medida e incertidumbre. |
 | Humaniza esto. Los 12 voluntarios terminaron el piloto. Eso demuestra que todos los clientes lo terminarán. | Una edición de estilo conserva la conclusión del autor. En una revisión aparte, señala el salto de los voluntarios a todos los clientes. |
+| Humaniza esto. El nuevo índice ayudaría a reducir los tiempos de espera. La mejora se ha estimado en local y está pendiente de confirmar en producción. El plazo, orientativo, es de 3 a 5 días. | Conserva «ayudaría», el origen de la estimación, que falta confirmarla y que el plazo es orientativo. |
 
 ## Español de España
 

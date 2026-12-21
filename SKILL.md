@@ -8,7 +8,7 @@ description: |
   publicitario, muletillas como «cabe destacar», negritas o paja.
 license: MIT
 metadata:
-  version: "5.0.2-es.2"
+  version: "5.0.2-es.3"
 ---
 
 # Humanizer
@@ -86,7 +86,7 @@ Identifica qué falla antes de cambiar un pasaje. A veces basta otro verbo u otr
 1. **Lee la pieza entera.** Busca la idea principal. Detecta párrafos que hacen el mismo movimiento en el mismo orden, aunque cambien las palabras. Fíjate tanto en lo que falta como en lo que sobra.
 2. **Reescribe los pasajes afectados.** Puedes unir, dividir o reordenar frases y párrafos. Si un pasaje necesita un detalle concreto, puedes añadir un dato que sepas cierto aunque no figure en el borrador ni en las fuentes. Si te falta un detalle útil, simplifica o pregunta.
 3. **Lee el resultado en voz alta.** ¿Este autor le diría esto a este lector? ¿Suena pensado en español o traducido? Busca los patrones de abajo en tu propia reescritura. Si has convertido una frase normal en una secuencia dramática, vuelve a unirla. Recupera un giro si al editar se perdió la voz del autor.
-4. **Compara el texto final con el original.** Revisa las citas carácter a carácter. Lee la conclusión junto a la original y restaura cualquier postura que hayas cambiado. Comprueba las cuentas con las cantidades, unidades y plazos originales. Recupera lo que se haya perdido al simplificar listas (§6), atenuantes (§9) o etiquetas (§19). Deja claros el grado de certeza y los pasos siguientes.
+4. **Compara el texto final con el original.** Revisa las citas carácter a carácter. Lee la conclusión junto a la original y restaura cualquier postura que hayas cambiado. Comprueba las cuentas con las cantidades, unidades y plazos originales. Recupera lo que se haya perdido al simplificar listas (§6), atenuantes (§9) o etiquetas (§19). Compara la fuerza de cada afirmación: «contribuye a reducir» no es «reduce», «ayudaría a» no es «permitiría», «tiene raíces en» no es «viene de» y «optimizar» no es «corregir». Conserva las salvedades («estimado», «orientativo», «pendiente de confirmar») junto al dato que limitan. Deja claros los pasos siguientes.
 
 ### Qué devolver
 
@@ -271,7 +271,7 @@ Cambia el elogio vacío por un detalle. Pueden quedarse un término técnico pre
 
 ### 13. Importancia inflada
 
-Vigila el cambio corriente presentado como «un hito» o «un antes y un después», la gran tendencia sin datos («en un mundo cada vez más digital») y la predicción automática de éxito. Revisa los apartados de plantilla sobre retos, premios y perspectivas de futuro. Conserva planes, premios y resultados reales, y el juicio propio del autor.
+Vigila el cambio corriente presentado como «un hito» o «un antes y un después», el superlativo de relleno («uno de los más fascinantes del planeta», «cambió por completo»), la gran tendencia sin datos («en un mundo cada vez más digital») y la predicción automática de éxito. Revisa los apartados de plantilla sobre retos, premios y perspectivas de futuro. Conserva planes, premios y resultados reales, y el juicio propio del autor.
 
 Si la reacción de un desconocido imaginario solo dramatiza un resultado, acaba en el resultado. Conserva la experiencia concreta que cuente el autor.
 

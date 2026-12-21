@@ -1,5 +1,10 @@
 # Changelog
 
+## 5.0.2-es.3
+
+- La comparación final revisa la fuerza de cada afirmación y conserva las salvedades, como «orientativo» o «pendiente de confirmar». En varios textos, «ayudarían a» se había convertido en «permitirían».
+- El patrón 13 incluye los superlativos de relleno, como «cambió por completo».
+
 ## 5.0.2-es.2
 
 - El patrón 2 cubre también el párrafo final entero de reflexión esperanzadora o invitación genérica al lector. Antes solo se retocaba.
