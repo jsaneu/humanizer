@@ -1,6 +1,6 @@
 # Changelog
 
-## 6.0.0
+## 5.0.2-es
 
 - Humanizer trabaja ahora con textos en español de España. Las instrucciones, los patrones, los ejemplos, el README y las comprobaciones están adaptados al español. La versión para inglés sigue en [blader/humanizer](https://github.com/blader/humanizer).
 - Nuevo apartado «Español de España» sobre trato, léxico y tiempos verbales. Respeta otras variedades si son las del autor.

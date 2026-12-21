@@ -8,7 +8,7 @@ description: |
   publicitario, muletillas como «cabe destacar», negritas o paja.
 license: MIT
 metadata:
-  version: "6.0.0"
+  version: "5.0.2-es"
 ---
 
 # Humanizer

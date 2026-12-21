@@ -1,6 +1,6 @@
 {
   "name": "humanizer",
-  "version": "6.0.0",
+  "version": "5.0.2-es",
   "description": "Reescribe textos en español de España que suenan a IA para que parezcan escritos por su autor, sin cambiar lo que dicen.",
   "author": {
     "name": "blader",

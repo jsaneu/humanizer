@@ -60,12 +60,12 @@ for unsupported_field in ("version:", "compatibility:", "allowed-tools:"):
         raise SystemExit(f"Remove unsupported YAML field: {unsupported_field[:-1]}")
 
 skill_version = require_match(
-    re.search(r'(?m)^\s+version:\s*["\']?([0-9]+\.[0-9]+\.[0-9]+)["\']?\s*$', yaml_metadata),
-    "Add metadata.version to SKILL.md as a three-part version",
+    re.search(r'(?m)^\s+version:\s*["\']?([0-9]+\.[0-9]+\.[0-9]+-es(?:\.[0-9]+)?)["\']?\s*$', yaml_metadata),
+    "Add metadata.version to SKILL.md as X.Y.Z-es or X.Y.Z-es.N",
 ).group(1)
 changelog_version = require_match(
-    re.search(r"(?m)^## ([0-9]+\.[0-9]+\.[0-9]+)$", CHANGELOG),
-    "Add a version heading to CHANGELOG.md",
+    re.search(r"(?m)^## ([0-9]+\.[0-9]+\.[0-9]+-es(?:\.[0-9]+)?)$", CHANGELOG),
+    "Add an X.Y.Z-es version heading to CHANGELOG.md",
 ).group(1)
 
 package_versions = {

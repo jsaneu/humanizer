@@ -36,7 +36,7 @@ When the user asks to check or adapt upstream changes:
 1. If the `upstream` remote is missing, add `https://github.com/blader/humanizer.git`. Run `git fetch upstream` and `git log --oneline main..upstream/main`. If there are no commits, say so and stop.
 2. Read `git diff main upstream/main`. Sort each change: adapt, not applicable to Spanish, or already covered. Show the list and wait for approval.
 3. Apply the approved changes on `espanol-de-espana`. Keep this fork's language, links, and pattern 10.
-4. Bump this fork's own version, add a `CHANGELOG.md` note that names the upstream version, refresh the CLI copy, and run the validator.
+4. Set the version to the new upstream version plus `-es`, add a `CHANGELOG.md` note, refresh the CLI copy, and run the validator.
 5. Try the changed patterns on Spanish drafts. Include one draft that must stay unchanged.
 6. Ask before committing. Then fast-forward `main` to the upstream commit you reviewed, even if nothing needed adapting.
 7. Build the ZIP from the repo root: `git archive --format=zip --prefix=humanizer/ -o ../humanizer-es.zip espanol-de-espana`. The user uploads it to claude.ai.
@@ -46,7 +46,7 @@ When the user asks to check or adapt upstream changes:
 Keep `SKILL.md` and `README.md` in sync.
 
 - **Patterns:** Patterns are numbered from 1 without gaps, strongest and most frequent first. A new tell earns a pattern only when no existing pattern already implies it; prefer folding it into an existing pattern. If you add, remove, or renumber a pattern, update the README tables, the README section title, and every §reference. The validator derives the count from the headings and checks that README pattern names match them.
-- **Version:** Keep the same version in `SKILL.md` under `metadata.version`, the first `CHANGELOG.md` heading, `.claude-plugin/plugin.json`, `.cursor-plugin/plugin.json`, and `.codex-plugin/plugin.json`. Do not add a top-level `version` field to the skill.
+- **Version:** Use the upstream version this fork is based on plus `-es`, such as `5.0.2-es`. For later changes on the same base, use `5.0.2-es.2`, then `5.0.2-es.3`. Keep the same version in `SKILL.md` under `metadata.version`, the first `CHANGELOG.md` heading, `.claude-plugin/plugin.json`, `.cursor-plugin/plugin.json`, and `.codex-plugin/plugin.json`. Do not add a top-level `version` field to the skill.
 - **Compatibility:** Keep install and use instructions neutral across agents. Names such as Claude Code, Cursor, OpenCode, and Codex are examples, not limits.
 - **Description:** The plugin manifests use the first sentence of the `SKILL.md` description.
 - **Length:** Every word of `SKILL.md` is read on each use. The validator caps it at 5,500 words; a change that adds words should earn them.
